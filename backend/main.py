@@ -946,7 +946,14 @@ def startup_event():
 # =========================================================
 # اجرای مستقیم فایل
 # =========================================================
+# نمایش فایل‌های سایت
+FRONTEND_DIR = BASE_DIR.parent / "frontend"
 
+app.mount(
+    "/",
+    StaticFiles(directory=str(FRONTEND_DIR), html=True),
+    name="frontend"
+)
 if __name__ == "__main__":
     import uvicorn
 
