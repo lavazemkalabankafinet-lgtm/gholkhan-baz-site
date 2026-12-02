@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مجموعه صنعتی قلخان باز؛ مجری پروژه‌های جوشکاری، برشکاری، ساخت سازه‌های فلزی و طراحی صنعتی">
+    <title>قلخان باز | صنعت، قدرت و مهندسی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span>مجموعه صنعتی قلخان باز</span>
+            <span>قدرت در ساخت، دقت در اجرا</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#home" class="brand">
+                <span class="logo-mark">ق</span>
+                <span class="brand-name">قلخان باز</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+
+            <nav class="nav" id="mainNav">
+                <a href="#home" class="active">صفحه اصلی</a>
+                <a href="#about">درباره ما</a>
+                <a href="#services">خدمات</a>
+                <a href="#products">محصولات</a>
+                <a href="#projects">پروژه‌ها</a>
+                <a href="#contact">ارتباط با ما</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="search-button" id="searchButton" aria-label="جستجو">⌕</button>
+                <button class="login-button" id="loginButton">ورود / ثبت‌نام</button>
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel">
+            <div class="container">
+                <input id="searchInput" type="search" placeholder="نام محصول یا خدمات موردنظر را بنویسید...">
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="eyebrow">مجموعه صنعتی قلخان باز</span>
+                <h1 id="heroTitle">قدرت در ساخت، هنر در مهندسی</h1>
+                <p id="heroDescription">
+                    ارائه خدمات تخصصی جوشکاری، برشکاری، ساخت سازه‌های فلزی و اجرای پروژه‌های صنعتی
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary">مشاهده خدمات</a>
+                    <a href="#contact" class="btn btn-outline">ارتباط با ما</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container about-grid">
+                <div class="about-content">
+                    <span class="section-tag">درباره مجموعه</span>
+                    <h2>مهندسی دقیق، ساخت قدرتمند</h2>
+                    <p>
+                        مجموعه صنعتی قلخان باز با تمرکز بر کیفیت ساخت، دقت در اجرا و رعایت اصول فنی،
+                        در زمینه تولید سازه‌های فلزی و ارائه خدمات صنعتی فعالیت می‌کند.
+                    </p>
+                    <p>
+                        هدف ما ارائه راهکارهای مناسب برای پروژه‌های صنعتی و جلب رضایت مشتریان است.
+                    </p>
+                    <a href="#contact" class="text-link">با ما در ارتباط باشید ←</a>
+                </div>
+                <div class="about-visual">
+                    <div class="about-symbol">ق</div>
+                    <span>صنعت، قدرت و مهندسی</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">توانمندی‌های ما</span>
+                    <h2>خدمات تخصصی مجموعه</h2>
+                    <p>خدمات صنعتی با توجه به نیاز و مشخصات پروژه شما</p>
+                </div>
+                <div class="items-grid" id="servicesGrid">
+                    <article class="service-card">
+                        <span class="card-icon">⚙</span>
+                        <h3>جوشکاری</h3>
+                        <p>انجام انواع عملیات جوشکاری صنعتی و سازه‌ای</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="card-icon">✂</span>
+                        <h3>برشکاری</h3>
+                        <p>برش قطعات فلزی با دقت و کیفیت مناسب</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="card-icon">▦</span>
+                        <h3>ساخت سازه‌های فلزی</h3>
+                        <p>طراحی و ساخت انواع سازه‌های فلزی</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="card-icon">🏗</span>
+                        <h3>ساخت پایه‌های بلند</h3>
+                        <p>ساخت پایه‌های بلند و تجهیزات مرتبط</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="card-icon">💡</span>
+                        <h3>ساخت پایه چراغ</h3>
+                        <p>ساخت پایه چراغ و سازه‌های روشنایی</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="card-icon">🎨</span>
+                        <h3>رنگ‌آمیزی صنعتی</h3>
+                        <p>اجرای پوشش و رنگ‌آمیزی قطعات صنعتی</p>
+                    </article>
+                    <article class="service-card">
+                        <span class="card-icon">📐</span>
+                        <h3>طراحی و نقشه‌کشی صنعتی</h3>
+                        <p>تهیه نقشه و طراحی فنی پروژه‌های صنعتی</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section products-section" id="products">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">محصولات مجموعه</span>
+                    <h2>محصولات و تولیدات</h2>
+                    <p>برای مشاهده جزئیات هر محصول روی آن کلیک کنید.</p>
+                </div>
+                <div class="items-grid" id="productsGrid">
+                    <article class="product-card">
+                        <div class="product-placeholder">▦</div>
+                        <div class="card-body">
+                            <h3>سازه‌های فلزی</h3>
+                            <p>انواع سازه‌های فلزی صنعتی</p>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-placeholder">🏗</div>
+                        <div class="card-body">
+                            <h3>پایه‌های بلند</h3>
+                            <p>پایه‌های بلند فلزی</p>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-placeholder">💡</div>
+                        <div class="card-body">
+                            <h3>پایه چراغ</h3>
+                            <p>انواع پایه چراغ فلزی</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">نمونه فعالیت‌ها</span>
+                    <h2>پروژه‌های اجراشده</h2>
+                    <p>بخشی از توانمندی‌ها و پروژه‌های مجموعه</p>
+                </div>
+                <div class="items-grid" id="projectsGrid">
+                    <article class="project-card">
+                        <div class="product-placeholder">🏭</div>
+                        <div class="card-body"><h3>پروژه‌های صنعتی</h3><p>نمونه‌ای از فعالیت‌های مجموعه</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="callout">
+            <div class="container callout-inner">
+                <div>
+                    <span class="section-tag">آماده همکاری هستیم</span>
+                    <h2>پروژه صنعتی خود را با ما آغاز کنید</h2>
+                    <p>برای دریافت مشاوره و بررسی درخواست خود با ما تماس بگیرید.</p>
+                </div>
+                <a href="#contact" class="btn btn-primary">ثبت درخواست</a>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">راه‌های ارتباطی</span>
+                    <h2>ارتباط با مجموعه</h2>
+                    <p>برای دریافت اطلاعات یا ثبت درخواست، فرم زیر را تکمیل کنید.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span>☎</span>
+                            <div><h3>تلفن</h3><p id="contactPhone">از طریق فرم تماس پیام بگذارید</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <span>⌖</span>
+                            <div><h3>آدرس</h3><p id="contactAddress">آدرس مجموعه</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉</span>
+                            <div><h3>ایمیل</h3><p id="contactEmail">ایمیل مجموعه</p></div>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <label>نام و نام خانوادگی
+                                <input name="name" required placeholder="نام شما">
+                            </label>
+                            <label>شماره تماس
+                                <input name="phone" required placeholder="شماره تماس">
+                            </label>
+                        </div>
+                        <label>موضوع درخواست
+                            <select name="subject" required>
+                                <option value="">انتخاب موضوع</option>
+                                <option>جوشکاری</option>
+                                <option>برشکاری</option>
+                                <option>ساخت سازه‌های فلزی</option>
+                                <option>ساخت پایه‌های بلند</option>
+                                <option>ساخت پایه چراغ</option>
+                                <option>رنگ‌آمیزی صنعتی</option>
+                                <option>طراحی و نقشه‌کشی صنعتی</option>
+                                <option>سایر موارد</option>
+                            </select>
+                        </label>
+                        <label>شرح درخواست
+                            <textarea name="message" rows="5" required placeholder="توضیحات خود را بنویسید..."></textarea>
+                        </label>
+                        <button class="btn btn-primary" type="submit">ارسال پیام</button>
+                        <p id="formMessage" class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a href="#home" class="brand footer-brand"><span class="logo-mark">ق</span><span class="brand-name">قلخان باز</span></a>
+                <p>قدرت در ساخت، دقت در اجرا</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">درباره ما</a>
+                <a href="#services">خدمات</a>
+                <a href="#products">محصولات</a>
+                <a href="#projects">پروژه‌ها</a>
+                <a href="#contact">ارتباط با ما</a>
+            </div>
+            <p class="copyright">تمامی حقوق برای مجموعه صنعتی قلخان باز محفوظ است.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="بازگشت به بالا">↑</button>
+
+    <!-- پنجره ورود و ثبت نام -->
+    <div class="modal" id="authModal">
+        <div class="modal-backdrop" data-close="auth"></div>
+        <div class="modal-box">
+            <button class="modal-close" data-close="auth">×</button>
+            <h2 id="authTitle">ورود به حساب کاربری</h2>
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="showLogin">ورود</button>
+                <button class="auth-tab" id="showRegister">ثبت‌نام</button>
+            </div>
+            <form id="authForm">
+                <label id="authNameWrap" class="hidden">نام و نام خانوادگی
+                    <input name="name" autocomplete="name">
+                </label>
+                <label>نام کاربری
+                    <input name="username" required autocomplete="username">
+                </label>
+                <label>رمز عبور
+                    <input name="password" type="password" required autocomplete="current-password">
+                </label>
+                <button class="btn btn-primary full-width" type="submit" id="authSubmit">ورود</button>
+                <p id="authMessage" class="form-message"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- جزئیات محصول یا خدمات -->
+    <div class="modal" id="detailModal">
+        <div class="modal-backdrop" data-close="detail"></div>
+        <div class="modal-box detail-box">
+            <button class="modal-close" data-close="detail">×</button>
+            <div id="detailContent"></div>
+        </div>
+    </div>
+
+    <!-- حساب کاربری -->
+    <div class="modal" id="accountModal">
+        <div class="modal-backdrop" data-close="account"></div>
+        <div class="modal-box">
+            <button class="modal-close" data-close="account">×</button>
+            <div id="accountContent"></div>
+        </div>
+    </div>
+
+    <!-- پنل مدیریت -->
+    <div class="modal admin-modal" id="adminModal">
+        <div class="modal-backdrop" data-close="admin"></div>
+        <div class="modal-box admin-box">
+            <button class="modal-close" data-close="admin">×</button>
+            <div class="admin-heading">
+                <div><span class="section-tag">مدیریت سایت</span><h2>پنل مدیریت قلخان باز</h2></div>
+            </div>
+            <div class="admin-tabs">
+                <button data-admin-tab="products" class="active">محصولات</button>
+                <button data-admin-tab="services">خدمات</button>
+                <button data-admin-tab="projects">پروژه‌ها</button>
+                <button data-admin-tab="messages">پیام‌ها</button>
+                <button data-admin-tab="settings">تنظیمات سایت</button>
+            </div>
+            <div id="adminContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
