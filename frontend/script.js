@@ -2,7 +2,7 @@
 "use strict";
 
 /* آدرس بک‌اند */
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "";
 
 const TOKEN_KEY = "gb_token";
 const USER_KEY = "gb_user";
